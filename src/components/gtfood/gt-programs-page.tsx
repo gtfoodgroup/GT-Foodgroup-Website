@@ -124,7 +124,7 @@ const DETAILS: ProgramDetail[] = [
     ],
     cta: { label: "Explore Our Menus", href: "/menus" },
     image: "/images/gt/programs-produce-box.jpg",
-    alt: "A GT Food Group box filled with fresh vegetables",
+    alt: "A GT Food Group produce box with a partner space labeled Your Business Name Here",
   },
 ];
 
@@ -148,7 +148,7 @@ const DETAIL_ES: Record<string, { eyebrow: string; headline: string; body: strin
     eyebrow: "Cajas de prescripción de alimentos",
     headline: "Ingredientes frescos para la forma en que las familias realmente cocinan.",
     body: "GT Food Group combina productos frescos, proteínas, lácteos y básicos culturalmente relevantes en cajas de alimentos pensadas según las necesidades nutricionales y las formas familiares de cocinar en casa.",
-    alt: "Una caja de GT Food Group llena de vegetales frescos",
+    alt: "Una caja de productos de GT Food Group con un espacio para el socio etiquetado Your Business Name Here",
     strip: ["Productos frescos", "Proteínas y lácteos", "Básicos culturalmente relevantes", "Composición guiada por RDN cuando se requiere clínicamente"],
     cta: "Explore nuestros menús",
   },
